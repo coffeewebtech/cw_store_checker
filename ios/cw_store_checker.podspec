@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
   s.name             = 'cw_store_checker'
-  s.version          = '1.0.0'
+  s.version          = '1.0.1'
   s.summary          = 'Detect APK/IPA install source with Swift Package Manager support.'
   s.description      = <<-DESC
 Maintained fork of store_checker with SPM support.

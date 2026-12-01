@@ -1,3 +1,7 @@
+## 1.0.1
+
+* Shorten package description to satisfy pub.dev pubspec conventions (≤180 chars).
+
 ## 1.0.0
 
 * Initial public release of `cw_store_checker`.

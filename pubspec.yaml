@@ -1,9 +1,8 @@
 name: cw_store_checker
-description: >
-  Detect the install source of an Android APK or iOS IPA (Play Store, App Store,
-  TestFlight, sideload, and OEM stores). Maintained fork of store_checker with
-  Swift Package Manager support.
-version: 1.0.0
+description: >-
+  Detect APK/IPA install source (Play Store, App Store, TestFlight, sideload,
+  OEM stores). Maintained fork of store_checker with SPM support.
+version: 1.0.1
 homepage: https://github.com/coffeewebtech/cw_store_checker
 repository: https://github.com/coffeewebtech/cw_store_checker
 issue_tracker: https://github.com/coffeewebtech/cw_store_checker/issues
